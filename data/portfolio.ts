@@ -23,9 +23,9 @@ export const profile = {
   githubUrl: "https://github.com/Greimer29",
   cvPath: "cv-greimer-perez.pdf",
   summary:
-    "Desarrollador full-stack con experiencia construyendo aplicaciones web y móviles, APIs, bots y automatización de procesos. Desarrollo y mantengo sistemas en producción para operaciones reales: punto de venta, inventario, seguimiento de entregas, control de caja, flujo de compras y reportes.",
+    "Desarrollador full-stack con experiencia construyendo aplicaciones web y móviles, APIs, bots y automatización de procesos. Desarrollo y mantengo sistemas en producción para operaciones reales",
   specialty:
-    "Me especializo en sistemas de gestión empresarial: POS, ERP, inventario, compras, caja, trazabilidad operativa, asistencia y permisos.",
+    "Me especializo en sistemas de gestión empresarial: POS, ERP, inventario, flujos de trabajo operativo.",
 };
 
 export const navLinks = [
@@ -38,9 +38,9 @@ export const navLinks = [
 ];
 
 export const heroFacts = [
-  { value: "Desde 2020", label: "experiencia profesional" },
-  { value: "6", label: "proyectos destacados" },
-  { value: "3", label: "plataformas: web, Android y escritorio" },
+  { value: "Desde 2020", label: "experiencia en desarrollo de soluciones" },
+  { value: "5", label: "proyectos destacados" },
+  { value: "Multiplataforma", label: "Web, Windows, Andorid" },
 ];
 
 export const architecture = {
@@ -97,8 +97,7 @@ export const projectFilters: {
 }[] = [
   { id: "all", label: "Todos" },
   { id: "multiplataforma", label: "Multiplataforma" },
-  { id: "integracion", label: "Integración y bots" },
-  { id: "web-movil", label: "Web y móvil" },
+  { id: "integracion", label: "Integración y bots" }
 ];
 
 export const projects: Project[] = [
@@ -112,7 +111,7 @@ export const projects: Project[] = [
     problem:
       "Un negocio necesita operar ventas, inventario, compras, clientes, caja y finanzas sin repartir la información entre herramientas desconectadas.",
     solution:
-      "Sistema multiplataforma en un monorepo TypeScript: API AdonisJS/MySQL, web React/Vite, escritorio Electron y Android, con módulos conectados para la operación diaria.",
+      "Sistema multiplataforma en un monorepo TypeScript: API AdonisJS/MySQL, web React/Vite, escritorio Electron y Android, (proximamente IOS) con módulos conectados para la operación diaria.",
     highlights: [
       "Ventas",
       "Inventario",
